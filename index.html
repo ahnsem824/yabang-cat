@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fde9c8" />
+  <meta name="description" content="야방캣 — 고양이 엉덩이를 톡톡 누르며 점수를 쌓는 캐주얼 클릭 게임" />
+  <meta property="og:title" content="야방캣 (Yabang Cat)" />
+  <meta property="og:description" content="고양이 엉덩이를 톡톡! 노려볼 땐 가만히, 행복할 땐 보너스. 한 번 물리면 끝." />
+  <meta property="og:type" content="website" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/img/happy.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>야방캣 🐈</title>
+</head>
+<body>
+  <main id="app">
+
+    <!-- ====================== 시작 화면 ====================== -->
+    <section id="start-screen" class="screen active" aria-labelledby="start-title">
+      <h1 id="start-title" class="logo">야방캣 <span aria-hidden="true">🐈</span></h1>
+      <p class="subtitle">고양이 엉덩이를 톡톡!<br/>노려볼 땐 가만히, 행복할 땐 +10 피버.</p>
+
+      <form id="profile-form" autocomplete="off">
+        <label for="player-name" class="label">이름을 입력해주세요</label>
+        <input
+          id="player-name"
+          name="player-name"
+          type="text"
+          maxlength="12"
+          placeholder="예: 야옹이"
+          required
+          inputmode="text"
+        />
+        <button type="submit" id="start-btn" class="btn primary" disabled>게임 시작</button>
+      </form>
+
+      <button type="button" id="show-ranking-from-start" class="btn ghost">🏆 랭킹 보기</button>
+
+      <p class="hint">tip — 엉덩이만 노리세요. 노려볼 땐 클릭 금지!</p>
+    </section>
+
+    <!-- ====================== 게임 화면 ====================== -->
+    <section id="game-screen" class="screen" aria-labelledby="game-title">
+      <h2 id="game-title" class="sr-only">게임 진행 중</h2>
+
+      <header class="hud">
+        <div class="hud-left">
+          <span class="hud-label">플레이어</span>
+          <span id="hud-name" class="hud-value">-</span>
+        </div>
+        <div class="hud-right">
+          <span class="hud-label">점수</span>
+          <span id="hud-score" class="hud-value score">0</span>
+        </div>
+      </header>
+
+      <div id="stage" class="stage">
+        <img id="cat-img" class="cat-img" src="assets/img/butt.svg" alt="고양이" draggable="false" />
+        <button
+          type="button"
+          id="hitzone"
+          class="hitzone"
+          aria-label="엉덩이 클릭"
+        ></button>
+        <div id="fever-toast" class="fever-toast" aria-live="polite"></div>
+      </div>
+
+      <p class="caption" id="state-caption">엉덩이를 노려보세요...</p>
+    </section>
+
+    <!-- ====================== 게임 오버 ====================== -->
+    <section id="gameover-screen" class="screen" aria-labelledby="gameover-title">
+      <h2 id="gameover-title" class="gameover-title">🦷 물렸다!</h2>
+      <p id="new-record-label" class="record hidden">🎉 신기록!</p>
+      <p class="final-score-label">최종 점수</p>
+      <p id="final-score" class="final-score">0</p>
+
+      <div class="row">
+        <button type="button" id="retry-btn" class="btn primary">다시하기</button>
+        <button type="button" id="show-ranking-from-gameover" class="btn ghost">🏆 랭킹</button>
+      </div>
+      <button type="button" id="back-to-start-btn" class="btn link">← 시작 화면으로</button>
+    </section>
+
+    <!-- ====================== 랭킹 모달 ====================== -->
+    <div id="ranking-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="ranking-title" hidden>
+      <div class="modal-body">
+        <h3 id="ranking-title">🏆 명예의 전당</h3>
+        <ol id="ranking-list" class="ranking-list"></ol>
+        <p id="ranking-empty" class="empty hidden">아직 기록이 없습니다.</p>
+        <button type="button" id="close-ranking-btn" class="btn primary">닫기</button>
+      </div>
+    </div>
+
+  </main>
+
+  <script src="game.js" defer></script>
+</body>
+</html>

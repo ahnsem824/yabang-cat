@@ -1,0 +1,20 @@
+{
+  "name": "야방캣 (Yabang Cat)",
+  "short_name": "야방캣",
+  "description": "고양이 엉덩이를 톡톡! 노려볼 땐 가만히, 행복할 땐 보너스. 한 번 물리면 끝.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fde9c8",
+  "theme_color": "#fde9c8",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/img/happy.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

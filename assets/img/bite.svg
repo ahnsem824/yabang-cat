@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="고양이가 입을 벌리고 무는 모습 (확대)">
+  <rect width="480" height="480" fill="#ff8a8a"/>
+  <!-- 위협 진동 라인 -->
+  <g opacity="0.5" stroke="#fff" stroke-width="3" fill="none">
+    <line x1="20" y1="40" x2="80" y2="60"/>
+    <line x1="400" y1="40" x2="460" y2="60"/>
+    <line x1="20" y1="420" x2="80" y2="400"/>
+    <line x1="400" y1="420" x2="460" y2="400"/>
+  </g>
+  <!-- 얼굴 (화면 가득) -->
+  <ellipse cx="240" cy="260" rx="200" ry="180" fill="#c39a5e"/>
+  <!-- 귀 (납작) -->
+  <polygon points="80,160 50,80 160,140" fill="#8a6a3a"/>
+  <polygon points="400,160 430,80 320,140" fill="#8a6a3a"/>
+  <!-- 눈 (분노) -->
+  <g>
+    <ellipse cx="170" cy="200" rx="35" ry="22" fill="#fff"/>
+    <ellipse cx="310" cy="200" rx="35" ry="22" fill="#fff"/>
+    <ellipse cx="170" cy="200" rx="20" ry="20" fill="#ffd34a"/>
+    <ellipse cx="310" cy="200" rx="20" ry="20" fill="#ffd34a"/>
+    <ellipse cx="170" cy="200" rx="6" ry="20" fill="#1a1a1a"/>
+    <ellipse cx="310" cy="200" rx="6" ry="20" fill="#1a1a1a"/>
+    <path d="M 130 175 L 210 195" stroke="#5a3a1a" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M 270 195 L 350 175" stroke="#5a3a1a" stroke-width="8" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 코 -->
+  <path d="M 220 240 L 260 240 L 240 260 Z" fill="#ff3333"/>
+  <!-- 입 (크게 벌림) -->
+  <ellipse cx="240" cy="350" rx="100" ry="80" fill="#3a0a0a"/>
+  <ellipse cx="240" cy="350" rx="80" ry="60" fill="#7a1a1a"/>
+  <!-- 혀 -->
+  <ellipse cx="240" cy="375" rx="50" ry="22" fill="#ff5577"/>
+  <!-- 윗니 -->
+  <polygon points="190,295 200,335 210,295" fill="#fff"/>
+  <polygon points="220,295 230,340 240,295" fill="#fff"/>
+  <polygon points="250,295 260,340 270,295" fill="#fff"/>
+  <polygon points="280,295 290,335 300,295" fill="#fff"/>
+  <!-- 송곳니 (크게) -->
+  <polygon points="175,300 185,360 200,300" fill="#fff"/>
+  <polygon points="280,300 295,360 305,300" fill="#fff"/>
+  <!-- 아랫니 -->
+  <polygon points="210,415 220,385 230,415" fill="#fff"/>
+  <polygon points="245,415 255,385 265,415" fill="#fff"/>
+  <text x="240" y="465" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#fff" opacity="0.7">bite</text>
+</svg>

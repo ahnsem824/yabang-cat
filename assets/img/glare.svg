@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-label="고양이가 뒤돌아 노려보는 모습">
+  <rect width="480" height="480" fill="#ffd8d8"/>
+  <ellipse cx="240" cy="430" rx="180" ry="22" fill="#e8b8b8"/>
+  <!-- 몸통 (살짝 옆돌린) -->
+  <ellipse cx="220" cy="330" rx="140" ry="110" fill="#c39a5e"/>
+  <!-- 꼬리 (긴장) -->
+  <path d="M 350 280 C 420 220, 430 350, 380 380" stroke="#8a6a3a" stroke-width="28" fill="none" stroke-linecap="round"/>
+  <!-- 머리 (뒤돌아본) -->
+  <ellipse cx="280" cy="200" rx="110" ry="100" fill="#c39a5e"/>
+  <!-- 귀 (쫑긋 + 살짝 뒤로) -->
+  <polygon points="210,150 200,90 260,140" fill="#8a6a3a"/>
+  <polygon points="350,150 360,90 300,140" fill="#8a6a3a"/>
+  <polygon points="215,145 215,110 245,140" fill="#ffb0b0"/>
+  <polygon points="345,145 345,110 315,140" fill="#ffb0b0"/>
+  <!-- 눈 (찢어진 노려보는 눈) -->
+  <g>
+    <path d="M 230 200 Q 250 188, 270 200 Q 250 208, 230 200 Z" fill="#fff"/>
+    <path d="M 290 200 Q 310 188, 330 200 Q 310 208, 290 200 Z" fill="#fff"/>
+    <!-- 노란 눈동자 + 가는 동공 -->
+    <ellipse cx="250" cy="200" rx="10" ry="6" fill="#ffd34a"/>
+    <ellipse cx="310" cy="200" rx="10" ry="6" fill="#ffd34a"/>
+    <rect x="248" y="194" width="4" height="12" rx="1" fill="#1a1a1a"/>
+    <rect x="308" y="194" width="4" height="12" rx="1" fill="#1a1a1a"/>
+    <!-- 위 눈꺼풀 (찌푸린) -->
+    <path d="M 220 195 L 280 188" stroke="#5a3a1a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M 280 188 L 340 195" stroke="#5a3a1a" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- 코 -->
+  <path d="M 275 225 L 285 225 L 280 232 Z" fill="#ff6b6b"/>
+  <!-- 입 (다물고 불만) -->
+  <path d="M 280 232 Q 270 248, 260 244" stroke="#5a3a1a" stroke-width="3" fill="none"/>
+  <path d="M 280 232 Q 290 248, 300 244" stroke="#5a3a1a" stroke-width="3" fill="none"/>
+  <!-- 수염 -->
+  <line x1="200" y1="225" x2="160" y2="220" stroke="#5a3a1a" stroke-width="1.5"/>
+  <line x1="200" y1="232" x2="160" y2="235" stroke="#5a3a1a" stroke-width="1.5"/>
+  <line x1="360" y1="225" x2="400" y2="220" stroke="#5a3a1a" stroke-width="1.5"/>
+  <line x1="360" y1="232" x2="400" y2="235" stroke="#5a3a1a" stroke-width="1.5"/>
+  <!-- 위협 이모지 효과 -->
+  <text x="400" y="120" font-size="36">⚠️</text>
+  <text x="240" y="465" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#8a6a3a" opacity="0.5">glare</text>
+</svg>
